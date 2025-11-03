@@ -40,7 +40,7 @@ Para rodar este projeto na sua máquina, siga os passos abaixo:
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
+    git clone [https://github.com/andrel629/HunterComReact.git](https://github.com/andrel629/HunterComReact.git)
     ```
 
 2.  **Navegue até o diretório do projeto:**
